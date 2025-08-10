@@ -3,6 +3,10 @@
   "displayName": "Zink",
   "description": "",
   "version": "0.0.1",
+  "repository": {
+    "type": "git",
+    "url": "https://www.github.com/mgismissing/vscode-zink"
+  },
   "engines": {
     "vscode": "^1.103.0"
   },
