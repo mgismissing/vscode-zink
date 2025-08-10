@@ -1,0 +1,107 @@
+{
+	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+	"name": "Zink",
+	"patterns": [
+		{ "include": "#keywords" },
+		{ "include": "#strings" },
+		{ "include": "#bstrings" },
+		{ "include": "#rstrings" },
+		{ "include": "#rawstrings" },
+		{ "include": "#numbers" }
+	],
+	"repository": {
+		"keywords": {
+			"patterns": [
+				{
+					"name": "invalid.deprecated.zink",
+					"match": "\\(\\)"
+				},
+				{
+					"name": "invalid.illegal.zink",
+					"match": "\\(,\\)"
+				},
+				{
+					"name": "keyword.control.zink",
+					"match": "\\b(if|elif|else|while|for|assert|use|from|as|at|in|try|catch|pass|continue|global|break|return|ret|def|del|and|or|not|is|has|class|with|raise)\\b"
+				},
+				{
+					"name": "entity.name.function.zink",
+					"match": "[a-zA-Z_][a-zA-Z0-9_]*(\\(|!)"
+				},
+				{
+					"name": "markup.heading.zink markup.deleted.zink",
+					"match": "(\\$|@\\^|@<-|@->|!)"
+				},
+				{
+					"name": "keyword.operator.assignment.zink",
+					"match": "(\\*\\*=|//=|\\+=|-=|\\*=|/=|\\.=|:=|%=|@=|&=|\\|=|\\^=|~=|<<=|>>=|=)"
+				},
+				{
+					"name": "keyword.operator.zink",
+					"match": "(\\*\\*|//|\\+|-|\\*|/|%|@|&|\\||\\^|~|<<|>>|#|\\?|!|\\\\)"
+				},
+				{
+					"name": "keyword.operator.comparison.zink",
+					"match": "(==|!=|<=|>=|<|>)"
+				},
+				{
+					"name": "constant.language.zink",
+					"match": "(True|False|None)"
+				}
+			]
+		},
+		"strings": {
+			"name": "string.quoted.double.zink",
+			"begin": "\"",
+			"end": "\"",
+			"patterns": [
+				{
+					"name": "constant.character.escape.zink",
+					"match": "\\\\."
+				}
+			]
+		},
+		"bstrings": {
+			"name": "string.quoted.double.zink",
+			"begin": "b\"",
+			"end": "\"",
+			"patterns": [
+				{
+					"name": "constant.character.escape.zink",
+					"match": "\\\\."
+				}
+			]
+		},
+		"rstrings": {
+			"name": "string.quoted.double.zink",
+			"begin": "r\"",
+			"end": "\"",
+			"patterns": [
+				{
+					"name": "constant.character.escape.zink",
+					"match": "\\\\."
+				}
+			]
+		},
+		"rawstrings": {
+			"name": "string.quoted.double.zink",
+			"begin": "R\"",
+			"end": "\"",
+			"patterns": [
+				{
+					"name": "constant.character.escape.zink",
+					"match": "\\\\."
+				}
+			]
+		},
+		"numbers": {
+			"patterns": [
+				{
+					"name": "constant.numeric.zink",
+					"match": "\\b(\\d|_)+(?:\\.(\\d|_)+)?\\b"
+				}	
+			]
+		}
+	},
+	"scopeName": "source.zink"
+}

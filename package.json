@@ -1,0 +1,25 @@
+{
+  "name": "zink",
+  "displayName": "Zink",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "zink",
+      "aliases": ["Zink", "zink"],
+      "extensions": [".z"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "zink",
+      "scopeName": "source.zink",
+      "path": "./syntaxes/zink.tmLanguage.json"
+    }]
+  }
+}
